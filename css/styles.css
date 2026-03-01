@@ -1,0 +1,149 @@
+/*Add basic styling: border, padding, margin, so we can see cards*/
+
+/* Import custom Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Butcherman&family=Cabin:ital,wght@0,400..700;1,400..700&family=Caesar+Dressing&family=Diplomata&family=Fascinate&family=Faster+One&family=Henny+Penny&family=Honk:MORF@15&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moo+Lah+Lah&family=Nabla&family=Nosifer&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Playwrite+US+Trad+Guides&family=Rubik+80s+Fade&family=Rubik+Beastly&family=Rubik+Burned&family=Snowburst+One&family=Whisper&family=Workbench&display=swap");
+
+/* Global color variables */
+:root {
+  --primary-green: #55a78a;
+  --primary-white: #db1ded;
+  --secondary-blue: #ff331f;
+  --secondary-green: #143f3d;
+  --secondary-red: #ff0000;
+  --radius: 1045px;
+  --radius-secondary: 50px;
+}
+
+/* Use border-box sizing everywhere */
+html {
+  box-sizing: border-box;
+}
+
+/* Apply border-box to all elements */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Main page styling - #1 */
+.wrapper {
+  display: flex;
+  /* flex-flow: row wrap; */
+  flex-direction: column;
+  justify-content: center;
+}
+/* Main page styling - #2 */
+body {
+  background: url(https://t4.ftcdn.net/jpg/04/16/28/15/240_F_416281579_t45mfWPWBlgGi9QV2KmqVem5aJfgXN9G.jpg);
+  font-family: Diplomata, sans-serif;
+  color: var(--primary-white);
+}
+/* FLEX Container holds all book cards */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+header {
+  text-align: center;
+}
+footer {
+  padding: 2rem;
+  margin: 3rem;
+}
+/* INDIVIDUAL CARD */
+.book-card {
+  border: 3px double #922d50;
+  border-radius: 11px;
+  padding: 1rem;
+  margin: 0;
+  width: 300px;
+  text-align: center;
+  opacity: 0.8;
+  background: rgba(0, 0, 0, 0.5);
+  background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2JnMDY4amZsdmRvaTg0aW5oOG1wMnViZWd4OTNldWx6MzRia2h5eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mRN4z5je2Ly6Mjvr0s/giphy.webp");
+  background-size: 300%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.book-card img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Mobile 1st: Responsive Design ---------- */
+/* small screens */
+@media (min-width: 300px) {
+  .card-container {
+    justify-content: center;
+  }
+}
+/* medium screens */
+@media (min-width: 600px) {
+  .card-container {
+    justify-content: space-evenly;
+  }
+}
+/* large screens */
+@media (min-width: 900px) {
+  .card-container {
+    justify-content: space-between;
+  }
+}
+.book-title {
+  font-family: Butcherman;
+  font-size: 2rem;
+  overflow-wrap: anywhere;
+  color: var(--secondary-green);
+  text-shadow:
+    4px 4px 3px #ddd333,
+    2px 8px 3px #dd3333;
+}
+.book-author {
+  color: var(--secondary-red);
+}
+/* Fancier header styling */
+h1 {
+  font-family: Nosifer, serif;
+  text-shadow:
+    2px 5px 0 #dd3333,
+    2px 3px 0 #ddd333,
+    8px 5px 12px #222;
+  font-size: 3rem;
+}
+form {
+  align-items: center;
+  text-align: center;
+}
+label {
+  font-size: 1.75rem;
+  color: #922d50;
+  /* 	firebrick */
+  text-shadow:
+    2px 3px 0 #dd3333,
+    2px 6px 0 #ddd333,
+    8px 5px 12px #222;
+  font-family: Workbench;
+}
+
+/* keep select & button together */
+#selectSubmitDiv {
+  flex: 1;
+}
+
+/* Castlevania style test that i created. WHOO HOO!  */
+select,
+button {
+  background-color: maroon;
+  color: gold;
+  font-family: Workbench;
+  padding-top: 0.15rem;
+  border: 15px solid;
+  border-image: url("https://wallpapers.com/images/high/blood-dripping-border-png-05252024-4tyhs8th7d58p71l.png")
+    45 round;
+  /* 		border: none; */
+  border-radius: 6px;
+}

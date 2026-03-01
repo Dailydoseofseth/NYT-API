@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="./css/styles.css" />
+    <title>NYT API</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1>NYT Best Seller's list</h1>
+      </header>
+      <main>
+        <form id="nyt-form">
+          <label for="genre">Choose Your Adventure!</label>
+          <div id="selectSubmitDiv">
+            <select name="genre" id="genre">
+              <option value="">--Select--</option>
+              <option value="combined-print-and-e-book-fiction">Fiction</option>
+              <option value="combined-print-and-e-book-nonfiction">
+                Non-Fiction
+              </option>
+            </select>
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+
+        <div class="card-container">
+          <!-- JS book cards here -->
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 NYT Best Sellers</p>
+      </footer>
+    </div>
+    <script src="./js/custom.js"></script>
+  </body>
+</html>
